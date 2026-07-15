@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Source-backed free LLM API limits, compatibility, lifecycle, and explainable sample probe status.">
+  <title>LLM Free Tier Status</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead__inner">
+      <div>
+        <p class="eyebrow">Verified provider facts · Reviewed 2026-07-15</p>
+        <h1>LLM Free Tier Status</h1>
+        <p class="lede">Compare official free-access terms without treating one sample key as an uptime monitor.</p>
+      </div>
+      <div class="masthead__stats" aria-label="Catalog summary">
+        <div><strong>4</strong><span>providers tracked</span></div>
+        <div><strong>4</strong><span>OpenAI compatible</span></div>
+        <div><strong>1</strong><span>retiring service</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="filter-band" aria-labelledby="filter-heading">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Catalog</p>
+            <h2 id="filter-heading">Find a usable free tier</h2>
+          </div>
+          <p><strong id="provider-count">4</strong> matches</p>
+        </div>
+        <form class="filters" id="provider-filters">
+          <label class="search-control">
+            <span>Search</span>
+            <input id="search-filter" name="query" type="search" placeholder="Provider, model, or limit" autocomplete="off">
+          </label>
+          <label>
+            <span>Free access type</span>
+            <select id="category-filter" name="category"><option value="all">All types</option><option value="provider-free-tier">Provider free tier</option><option value="retiring-free-tier">Retiring free tier</option><option value="free-model-aggregator">Free model aggregator</option></select>
+          </label>
+          <label>
+            <span>Credit card</span>
+            <select id="card-filter" name="creditCard"><option value="all">Any</option><option value="not-required">Not required</option><option value="required">Required</option></select>
+          </label>
+          <label>
+            <span>OpenAI compatible</span>
+            <select id="compatibility-filter" name="openaiCompatible"><option value="all">Any</option><option value="yes">Yes</option><option value="no">No</option></select>
+          </label>
+          <label>
+            <span>Sample probe</span>
+            <select id="probe-filter" name="probe"><option value="all">Any state</option><option value="not-checked">Not checked</option><option value="available">Available</option><option value="credential-rejected">Credential rejected</option><option value="sample-rate-limited">Sample limited</option><option value="endpoint-error">Endpoint error</option><option value="network-error">Network error</option><option value="request-rejected">Request rejected</option></select>
+          </label>
+        </form>
+      </div>
+    </section>
+
+    <section class="table-band" aria-label="Free LLM API providers">
+      <div class="shell shell--wide">
+        <div class="table-wrap">
+          <table id="provider-table">
+            <thead><tr><th>Provider</th><th>Free access</th><th>Card</th><th>OpenAI</th><th>Limits</th><th>Sample probe</th><th>Sources checked</th><th>Access</th></tr></thead>
+            <tbody>
+          <tr data-provider-id="gemini">
+            <td data-label="Provider">
+              <strong>Google Gemini API</strong>
+              <span class="provider-meta">https://generativelanguage.googleapis.com/v1beta/openai/</span>
+            </td>
+            <td data-label="Free access">Provider free tier</td>
+            <td data-label="Credit card">Not required</td>
+            <td data-label="OpenAI compatible">Yes</td>
+            <td data-label="Limits">
+              <strong class="quota">Dynamic / unknown</strong>
+              <span class="cell-detail">Free-tier quotas vary by model and project. Google directs users to AI Studio for the active limits assigned to their project.</span>
+            </td>
+            <td data-label="Probe">
+              <span class="probe probe--not-checked">not-checked</span>
+              <span class="cell-detail">No authenticated probe has been published.</span>
+            </td>
+            <td data-label="Sources checked">
+              <time datetime="2026-07-15">2026-07-15</time>
+              <span class="source-links"><a href="https://ai.google.dev/gemini-api/docs/billing" rel="noreferrer">Gemini API billing</a><span aria-hidden="true"> · </span><a href="https://ai.google.dev/gemini-api/docs/rate-limits" rel="noreferrer">Gemini API rate limits</a><span aria-hidden="true"> · </span><a href="https://ai.google.dev/gemini-api/docs/openai" rel="noreferrer">Gemini OpenAI compatibility</a></span>
+            </td>
+            <td data-label="Access"><a class="row-action" href="https://aistudio.google.com/apikey" rel="noreferrer">Get API access</a></td>
+          </tr>
+          <tr data-provider-id="github-models">
+            <td data-label="Provider">
+              <strong>GitHub Models</strong>
+              <span class="provider-meta">https://models.github.ai/inference</span>
+              <span class="retirement">Retires 2026-07-30</span>
+            </td>
+            <td data-label="Free access">Retiring free tier</td>
+            <td data-label="Credit card">Not required</td>
+            <td data-label="OpenAI compatible">Yes</td>
+            <td data-label="Limits">
+              <strong class="quota">Dynamic / unknown</strong>
+              <span class="cell-detail">Limits vary by model and Copilot plan. New customers are no longer accepted, and the service retires on 2026-07-30.</span>
+            </td>
+            <td data-label="Probe">
+              <span class="probe probe--not-checked">not-checked</span>
+              <span class="cell-detail">No authenticated probe has been published.</span>
+            </td>
+            <td data-label="Sources checked">
+              <time datetime="2026-07-15">2026-07-15</time>
+              <span class="source-links"><a href="https://github.blog/changelog/2026-07-01-github-models-is-being-fully-retired-on-july-30-2026/" rel="noreferrer">GitHub Models retirement announcement</a><span aria-hidden="true"> · </span><a href="https://docs.github.com/en/rest/models/catalog" rel="noreferrer">GitHub Models catalog API</a><span aria-hidden="true"> · </span><a href="https://docs.github.com/en/billing/concepts/product-billing/github-models" rel="noreferrer">GitHub Models billing</a></span>
+            </td>
+            <td data-label="Access"><span class="closed-label">New access closed</span></td>
+          </tr>
+          <tr data-provider-id="groq">
+            <td data-label="Provider">
+              <strong>GroqCloud</strong>
+              <span class="provider-meta">https://api.groq.com/openai/v1</span>
+            </td>
+            <td data-label="Free access">Provider free tier</td>
+            <td data-label="Credit card">Not required</td>
+            <td data-label="OpenAI compatible">Yes</td>
+            <td data-label="Limits">
+              <strong class="quota">Dynamic / unknown</strong>
+              <span class="cell-detail">Free Plan limits are model-specific and organization-wide. The account Limits page is authoritative for the exact active quota.</span>
+            </td>
+            <td data-label="Probe">
+              <span class="probe probe--not-checked">not-checked</span>
+              <span class="cell-detail">No authenticated probe has been published.</span>
+            </td>
+            <td data-label="Sources checked">
+              <time datetime="2026-07-15">2026-07-15</time>
+              <span class="source-links"><a href="https://console.groq.com/docs/rate-limits" rel="noreferrer">GroqCloud rate limits</a><span aria-hidden="true"> · </span><a href="https://console.groq.com/docs/openai" rel="noreferrer">Groq OpenAI compatibility</a><span aria-hidden="true"> · </span><a href="https://console.groq.com/docs/billing-faqs" rel="noreferrer">Groq billing FAQ</a></span>
+            </td>
+            <td data-label="Access"><a class="row-action" href="https://console.groq.com/keys" rel="noreferrer">Get API access</a></td>
+          </tr>
+          <tr data-provider-id="openrouter">
+            <td data-label="Provider">
+              <strong>OpenRouter</strong>
+              <span class="provider-meta">https://openrouter.ai/api/v1</span>
+            </td>
+            <td data-label="Free access">Free model aggregator</td>
+            <td data-label="Credit card">Not required</td>
+            <td data-label="OpenAI compatible">Yes</td>
+            <td data-label="Limits">
+              <strong class="quota">20 RPM · 50 requests/day</strong>
+              <span class="cell-detail">Free model variants allow 20 RPM and 50 requests/day before purchasing at least $10 in credits; provider capacity can add further limits.</span>
+            </td>
+            <td data-label="Probe">
+              <span class="probe probe--not-checked">not-checked</span>
+              <span class="cell-detail">No authenticated probe has been published.</span>
+            </td>
+            <td data-label="Sources checked">
+              <time datetime="2026-07-15">2026-07-15</time>
+              <span class="source-links"><a href="https://openrouter.ai/docs/api/reference/limits" rel="noreferrer">OpenRouter API limits</a><span aria-hidden="true"> · </span><a href="https://openrouter.ai/docs/guides/routing/model-variants/free" rel="noreferrer">OpenRouter free model variants</a><span aria-hidden="true"> · </span><a href="https://openrouter.ai/docs/quickstart" rel="noreferrer">OpenRouter quickstart</a></span>
+            </td>
+            <td data-label="Access"><a class="row-action" href="https://openrouter.ai/settings/keys" rel="noreferrer">Get API access</a></td>
+          </tr>
+            </tbody>
+          </table>
+          <p id="empty-state" class="empty-state" hidden>No providers match these filters.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="method-band">
+      <div class="shell method-grid">
+        <div>
+          <p class="eyebrow">Interpretation</p>
+          <h2>Sample facts, not status theater</h2>
+        </div>
+        <p><strong>401/403</strong> means the sample credential failed. <strong>429</strong> means that sample was limited. Only network and 5xx responses indicate a sampled endpoint reachability problem, never a provider-wide outage.</p>
+        <a class="hosted-cta" href="https://aiapiv2.pekpik.com/register?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=llm-free-tier-status">Need stable hosted access?</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="shell"><span>Data is reviewed against official sources.</span><a href="https://github.com/linny006-tecch/llm-free-tier-status/blob/main/README.md#data">Methodology and data contract</a></div></footer>
+  <script id="provider-data" type="application/json">[{"id":"gemini","name":"Google Gemini API","category":"provider-free-tier","signup_url":"https://aistudio.google.com/apikey","base_url":"https://generativelanguage.googleapis.com/v1beta/openai/","openai_compatible":true,"credit_card_required":false,"models":["Free-tier model availability varies; see the official pricing and rate-limit pages"],"limits":{"status":"model-and-account-dependent","requests_per_minute":null,"requests_per_day":null,"summary":"Free-tier quotas vary by model and project. Google directs users to AI Studio for the active limits assigned to their project."},"availability":{"status":"active","accepting_new_users":true,"retires_at":null,"note":"New accounts begin on the Free Tier; only selected models include free-tier usage."},"official_sources":[{"title":"Gemini API billing","url":"https://ai.google.dev/gemini-api/docs/billing"},{"title":"Gemini API rate limits","url":"https://ai.google.dev/gemini-api/docs/rate-limits"},{"title":"Gemini OpenAI compatibility","url":"https://ai.google.dev/gemini-api/docs/openai"}],"source_checked_at":"2026-07-15","probe":{"endpoint_reachable":null,"credential_valid":null,"sample_quota_exhausted":null,"model_available":null,"http_status":null,"latency_ms":null,"checked_at":null,"classification":"not-checked","explanation":"No authenticated probe has been published."}},{"id":"github-models","name":"GitHub Models","category":"retiring-free-tier","signup_url":null,"base_url":"https://models.github.ai/inference","openai_compatible":true,"credit_card_required":false,"models":["Existing-customer catalog only until retirement"],"limits":{"status":"retiring","requests_per_minute":null,"requests_per_day":null,"summary":"Limits vary by model and Copilot plan. New customers are no longer accepted, and the service retires on 2026-07-30."},"availability":{"status":"retiring","accepting_new_users":false,"retires_at":"2026-07-30","note":"GitHub announced full retirement of the playground, catalog, inference API, and BYOK on 2026-07-30."},"official_sources":[{"title":"GitHub Models retirement announcement","url":"https://github.blog/changelog/2026-07-01-github-models-is-being-fully-retired-on-july-30-2026/"},{"title":"GitHub Models catalog API","url":"https://docs.github.com/en/rest/models/catalog"},{"title":"GitHub Models billing","url":"https://docs.github.com/en/billing/concepts/product-billing/github-models"}],"source_checked_at":"2026-07-15","probe":{"endpoint_reachable":null,"credential_valid":null,"sample_quota_exhausted":null,"model_available":null,"http_status":null,"latency_ms":null,"checked_at":null,"classification":"not-checked","explanation":"No authenticated probe has been published."}},{"id":"groq","name":"GroqCloud","category":"provider-free-tier","signup_url":"https://console.groq.com/keys","base_url":"https://api.groq.com/openai/v1","openai_compatible":true,"credit_card_required":false,"models":["llama-3.1-8b-instant","openai/gpt-oss-20b","openai/gpt-oss-120b"],"limits":{"status":"model-and-account-dependent","requests_per_minute":null,"requests_per_day":null,"summary":"Free Plan limits are model-specific and organization-wide. The account Limits page is authoritative for the exact active quota."},"availability":{"status":"active","accepting_new_users":true,"retires_at":null,"note":"The Free Plan uses model-specific request and token limits."},"official_sources":[{"title":"GroqCloud rate limits","url":"https://console.groq.com/docs/rate-limits"},{"title":"Groq OpenAI compatibility","url":"https://console.groq.com/docs/openai"},{"title":"Groq billing FAQ","url":"https://console.groq.com/docs/billing-faqs"}],"source_checked_at":"2026-07-15","probe":{"endpoint_reachable":null,"credential_valid":null,"sample_quota_exhausted":null,"model_available":null,"http_status":null,"latency_ms":null,"checked_at":null,"classification":"not-checked","explanation":"No authenticated probe has been published."}},{"id":"openrouter","name":"OpenRouter","category":"free-model-aggregator","signup_url":"https://openrouter.ai/settings/keys","base_url":"https://openrouter.ai/api/v1","openai_compatible":true,"credit_card_required":false,"models":["openrouter/free","Model IDs ending in :free"],"limits":{"status":"documented-with-conditions","requests_per_minute":20,"requests_per_day":50,"summary":"Free model variants allow 20 RPM and 50 requests/day before purchasing at least $10 in credits; provider capacity can add further limits."},"availability":{"status":"active","accepting_new_users":true,"retires_at":null,"note":"Free variants may have lower availability than paid routes, especially during peak demand."},"official_sources":[{"title":"OpenRouter API limits","url":"https://openrouter.ai/docs/api/reference/limits"},{"title":"OpenRouter free model variants","url":"https://openrouter.ai/docs/guides/routing/model-variants/free"},{"title":"OpenRouter quickstart","url":"https://openrouter.ai/docs/quickstart"}],"source_checked_at":"2026-07-15","probe":{"endpoint_reachable":null,"credential_valid":null,"sample_quota_exhausted":null,"model_available":null,"http_status":null,"latency_ms":null,"checked_at":null,"classification":"not-checked","explanation":"No authenticated probe has been published."}}]</script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
