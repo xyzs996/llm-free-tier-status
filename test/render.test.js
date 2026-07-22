@@ -62,8 +62,9 @@ test('README leads with a runnable command, limitations, sources, and a measured
     'hosted fallback should be visible before the catalog',
   );
   assert.match(readme, /docs\/assets\/status-page\.png/);
-  assert.match(readme, /free-llm-for-coding-agents/);
-  assert.match(readme, /free-tier-llm-router/);
+  assert.match(readme, /https:\/\/github\.com\/xyzs996\/free-llm-for-coding-agents/);
+  assert.match(readme, /https:\/\/github\.com\/xyzs996\/free-tier-llm-router/);
+  assert.doesNotMatch(readme, /linny006-tecch/);
 });
 
 test('Pages HTML includes accessible filters and source-backed provider rows before JavaScript', async () => {
@@ -88,8 +89,9 @@ test('Pages HTML includes accessible filters and source-backed provider rows bef
   assert.match(html, /<script type="module" src="\.\/app\.js"><\/script>/);
   assert.match(
     html,
-    /href="https:\/\/github\.com\/linny006-tecch\/llm-free-tier-status\/blob\/main\/README\.md#data"/,
+    /href="https:\/\/github\.com\/xyzs996\/llm-free-tier-status\/blob\/main\/README\.md#data"/,
   );
+  assert.doesNotMatch(html, /linny006-tecch/);
   assert.doesNotMatch(html, /href="\.\.\/README\.md"/);
   for (const classification of [
     'not-checked',

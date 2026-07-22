@@ -149,8 +149,8 @@ This repository contains no working credentials. Keep probe keys in environment 
 
 ## Related projects
 
-- [Free LLM for Coding Agents](https://github.com/linny006-tecch/free-llm-for-coding-agents) generates reviewable setup artifacts for popular coding clients.
-- [Free Tier LLM Router](https://github.com/linny006-tecch/free-tier-llm-router) combines your own provider keys behind one local endpoint with controlled failover.
+- [Free LLM for Coding Agents](https://github.com/xyzs996/free-llm-for-coding-agents) generates reviewable setup artifacts for popular coding clients.
+- [Free Tier LLM Router](https://github.com/xyzs996/free-tier-llm-router) combines your own provider keys behind one local endpoint with controlled failover.
 `;
 }
 
@@ -255,7 +255,7 @@ ${rows}
     </section>
   </main>
 
-  <footer><div class="shell"><span>Data is reviewed against official sources.</span><a href="https://github.com/linny006-tecch/llm-free-tier-status/blob/main/README.md#data">Methodology and data contract</a></div></footer>
+  <footer><div class="shell"><span>Data is reviewed against official sources.</span><a href="https://github.com/xyzs996/llm-free-tier-status/blob/main/README.md#data">Methodology and data contract</a></div></footer>
   <script id="provider-data" type="application/json">${embeddedData}</script>
   <script type="module" src="./app.js"></script>
 </body>
