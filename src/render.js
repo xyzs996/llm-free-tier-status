@@ -96,6 +96,8 @@ function renderReadme(providers) {
 
   return `# LLM Free Tier Status
 
+> **Archived. This project moved to [free-llm-api](https://github.com/xyzs996/free-llm-api).** The catalog, the probe semantics, and the status page continue there, alongside the client setup generator. This repository is read-only; the data below is frozen at the date given in the next line and is no longer reviewed.
+
 Source-backed free LLM API facts, explainable sample probes, and a filterable static status page.
 
 > Sources last reviewed: ${latestSourceCheck}. A probe describes one sampled request, not provider-wide uptime.
@@ -110,7 +112,7 @@ Open \`http://127.0.0.1:4173\`. Node.js 20+ is required; there are no runtime de
 
 Need a managed endpoint instead of free-tier variability? [Create a PekPik API account](${hostedCta}).
 
-Star this repository to bookmark the dataset and follow releases. Stars never unlock keys, credits, or higher limits.
+The maintained dataset now lives in [free-llm-api](https://github.com/xyzs996/free-llm-api). A star changes nothing about any provider's keys, credits, or limits, and neither project gives anything in return for one.
 
 ![Filterable LLM free-tier status page](docs/assets/status-page.png)
 

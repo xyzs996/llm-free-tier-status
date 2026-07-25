@@ -53,7 +53,8 @@ test('README leads with a runnable command, limitations, sources, and a measured
     readme,
     /https:\/\/aiapiv2\.pekpik\.com\/register\?utm_source=github&utm_medium=repo&utm_campaign=llm-free-tier-status/,
   );
-  assert.match(readme, /Star this repository to bookmark the dataset and follow releases\./);
+  assert.match(readme, /^> \*\*Archived\. This project moved to \[free-llm-api\]/m);
+  assert.match(readme, /A star changes nothing about any provider's keys, credits, or limits/);
   assert.match(readme, /GROQ_API_KEY=YOUR_API_KEY npm run probe -- --provider groq/);
   assert.match(readme, /data\/probe-output\.json/);
   assert.doesNotMatch(readme, /429.*exhausted its quota/);
